@@ -1,3 +1,17 @@
+__NOTOC__
+__NOEDITSECTION__
+<div style="background-color:#DFEAF9; border: 1px #aaa solid;padding-top:20px;padding-left:1em;padding-right:1em;padding-bottom:1em"><span style=" font-size:110%; font-weight:500">Welcome to the user-editable [[Help:Contents|wiki]] for {{external|[http://audacity.sourceforge.net/ Audacity]}}<sup>&reg;</sup> -  a free, [[Audacity Awards|award-winning]] open source program for recording and editing sound.  Audacity runs on Mac OS X, Microsoft Windows, GNU/Linux and other operating systems.</span><br clear=all>
+{{note|1=
+This '''Audacity Wiki''' is for the '''[http://audacity.sourceforge.net/download/ current version of Audacity]'''. It is '''''strongly''''' recommended that you use the current version in conjunction with the current [http://manual.audacityteam.org/o/ Audacity Manual].
+*You can get help for any 2.0.x version by asking on the [http://forum.audacityteam.org/viewforum.php?f=45 Audacity Forum].
+*Find pages in this Wiki: ''by [[:Category:Category|category]], by [[Special:Popularpages|popularity]], [[Special:PrefixIndex|all pages]],'' [http://wiki.audacityteam.org/index.php?title=Special%3AAllpages&from=&namespace=2 user home pages]}}
+<div style="position:relative;top:-10px;">{{alert|If you are using Audacity version 2.0.5 or earlier you will need to use the [http://legacywiki.audacityteam.org/wiki/Audacity_Legacy_Wiki_Home_Page '''Legacy Wiki'''].}}</div>
+<div style="background-color:#DFEAF9; border: none; margin-top:1em;padding-left:1em;padding-right:1em;padding-bottom:0.2em;">
+<hr>
+</div>
+<div style="background-color:#f9f9f9; border: 1px #aaa solid;margin-top:1em;padding-left:1em;padding-right:1em;padding-bottom:1em;">
+==[[:Category:For Users|For Users]]==
+
 
 <div style="width: 50%;float: left;">
 ===Manuals===
