@@ -1,12 +1,23 @@
+##For Users
+Manuals|Help
+---|---
+[Online Audacity Manual](http://manual.audacityteam.org/o/man/faq.html)<br><br>[Downloadable Manual for Audacity](http://manual.audacityteam.org/o/man/faq.html)<br><br>[Online Audacity alpha development Manual](http://manual.audacityteam.org/o/man/faq.html)<br><br>[Online legacy Audacity 1.2 Manual](http://manual.audacityteam.org/o/man/faq.html)|[Frequently Asked Questions](http://manual.audacityteam.org/o/man/faq.html)<br><br>[Ask on the forum](http://www.audacityteam.org/forum/)
+
+
+Resources|Participation
+---|---
+[[CreatedUsingAudacity|User-created music]] and [[Music|more about music]]<br><br>[[Plugins|Effects Plugins]]|[[Reporting Bugs|Report Bugs]]<br><br>[[Feature Requests|Suggest Features]]<br><br>[[Contribute|Help us with...]]
+
+
 __NOTOC__
 
-'''html
+
 <div style="background-color:#f9f9f9; border: 1px #aaa solid;margin-top:1em;padding-left:1em;padding-right:1em;padding-bottom:1em;">
-'''
+
 ==[[:Category:For Users|For Users]]==
 
 
-<div style="width: 50%;float: left;">
+
 ===Manuals===
 *[http://manual.audacityteam.org/o/ Online Audacity Manual] 
 *[http://manual.audacityteam.org/o/man/unzipping_the_manual.html Downloadable Manual for Audacity] 
