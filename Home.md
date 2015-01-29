@@ -1,4 +1,3 @@
-__NOTOC__
 <div style="background-color:#DFEAF9; border: 1px #aaa solid;padding-top:20px;padding-left:1em;padding-right:1em;padding-bottom:1em"><span style=" font-size:110%; font-weight:500">Welcome to the user-editable  for  -  a free,  open source program for recording and editing sound.  Audacity runs on Mac OS X, Microsoft Windows, GNU/Linux and other operating systems.</span><br clear=all>
 {{note|1=
 This '''Audacity Wiki''' is for the '''[http://audacity.sourceforge.net/download/ current version of Audacity]'''. It is '''''strongly''''' recommended that you use the current version in conjunction with the current [http://manual.audacityteam.org/o/ Audacity Manual].
